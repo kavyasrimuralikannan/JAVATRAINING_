@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0032-longest-valid-parentheses) |
 | [0541-reverse-string-ii](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0541-reverse-string-ii) |
 | [0848-shifting-letters](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0848-shifting-letters) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/kavyasrimuralikannan/datastructures/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -27,8 +28,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0848-shifting-letters) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/kavyasrimuralikannan/datastructures/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0848-shifting-letters) |
+## Simulation
+|  |
+| ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/kavyasrimuralikannan/datastructures/tree/master/2011-final-value-of-variable-after-performing-operations) |
 <!---LeetCode Topics End-->
