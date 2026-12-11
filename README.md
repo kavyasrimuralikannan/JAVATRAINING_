@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0032-longest-valid-parentheses) |
 | [0541-reverse-string-ii](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0541-reverse-string-ii) |
+| [0848-shifting-letters](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0848-shifting-letters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -22,4 +23,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0541-reverse-string-ii](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0541-reverse-string-ii) |
+## Array
+|  |
+| ------- |
+| [0848-shifting-letters](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0848-shifting-letters) |
+## Prefix Sum
+|  |
+| ------- |
+| [0848-shifting-letters](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0848-shifting-letters) |
 <!---LeetCode Topics End-->
