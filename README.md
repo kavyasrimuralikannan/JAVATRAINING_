@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0848-shifting-letters](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0848-shifting-letters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/kavyasrimuralikannan/datastructures/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2018-check-if-word-can-be-placed-in-crossword](https://github.com/kavyasrimuralikannan/datastructures/tree/master/2018-check-if-word-can-be-placed-in-crossword) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -37,4 +38,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/kavyasrimuralikannan/datastructures/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## Matrix
+|  |
+| ------- |
+| [2018-check-if-word-can-be-placed-in-crossword](https://github.com/kavyasrimuralikannan/datastructures/tree/master/2018-check-if-word-can-be-placed-in-crossword) |
+## Enumeration
+|  |
+| ------- |
+| [2018-check-if-word-can-be-placed-in-crossword](https://github.com/kavyasrimuralikannan/datastructures/tree/master/2018-check-if-word-can-be-placed-in-crossword) |
 <!---LeetCode Topics End-->
