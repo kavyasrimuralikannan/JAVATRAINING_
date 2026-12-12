@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0032-longest-valid-parentheses) |
+| [0096-unique-binary-search-trees](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0096-unique-binary-search-trees) |
 ## Stack
 |  |
 | ------- |
@@ -47,4 +48,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2018-check-if-word-can-be-placed-in-crossword](https://github.com/kavyasrimuralikannan/datastructures/tree/master/2018-check-if-word-can-be-placed-in-crossword) |
+## Math
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0096-unique-binary-search-trees) |
+## Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0096-unique-binary-search-trees) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0096-unique-binary-search-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/kavyasrimuralikannan/datastructures/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
